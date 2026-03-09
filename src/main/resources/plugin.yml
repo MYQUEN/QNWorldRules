@@ -1,0 +1,27 @@
+name: QNWorldRules
+version: 1.0.0
+main: org.quen.worldrules.Main
+load: POSTWORLD
+commands:
+  WorldRules:
+    aliases:
+      - qnwrs
+    usage: /<command>
+    permission: WorldRules.admin
+permissions:
+  WorldRules.admin.*:
+    default: op
+  WorldRules.bypass.place-block:
+    default: false
+  WorldRules.bypass.break-block:
+    default: false
+  WorldRules.bypass.left-click-block:
+    default: false
+  WorldRules.bypass.right-click-block:
+    default: false
+  WorldRules.bypass.use-item:
+    default: false
+  WorldRules.bypass.left-click-entity:
+    default: false
+  WorldRules.bypass.right-click-entity:
+    default: false

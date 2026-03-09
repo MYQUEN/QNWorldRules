@@ -1,0 +1,33 @@
+package org.quen.worldrules.listener;
+
+import org.quen.worldrules.config.Law;
+import org.quen.worldrules.util.EnumUtils;
+import org.bukkit.Material;
+import org.bukkit.block.Block;
+import org.bukkit.block.data.Waterlogged;
+import org.bukkit.event.EventHandler;
+import org.bukkit.event.EventPriority;
+import org.bukkit.event.Listener;
+import org.bukkit.event.block.BlockFromToEvent;
+
+import java.util.Set;
+
+public class LiquidFlowListener implements Listener {
+    private static final Set<Material> WATER = EnumUtils.allOf(Material.class,
+            "WATER", "BUBBLE_COLUMN", "KELP_PLANT", "SEAGRASS", "TALL_SEAGRASS");
+
+    @EventHandler(priority = EventPriority.LOWEST, ignoreCancelled = true)
+    public void onBlockFromTo(BlockFromToEvent e) {
+        Block block = e.getBlock();
+        Material type = block.getType();
+        if (WATER.contains(type) || block.getBlockData() instanceof Waterlogged) {
+            if (Law.get(block.getWorld()).preventWaterFlow) {
+                e.setCancelled(true);
+            }
+        } else if (type == Material.LAVA) {
+            if (Law.get(block.getWorld()).preventLavaFlow) {
+                e.setCancelled(true);
+            }
+        }
+    }
+}

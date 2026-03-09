@@ -1,0 +1,14 @@
+prefix: §7§l[§6§lWorldRules§7§l] §r
+command-help-message: |-
+  §f/WorldRules reload §6- 重载插件的配置文件
+  §f/WorldRules world §6- 查看当前所在世界名
+  §f/WorldRules query §6- 切换查询模式（点击方块或实体查看其名）
+command-reload-message: §a配置文件重载完成。
+command-world-message: §f当前所在世界为： {0}。
+command-query-enabled: §a查询模式已启用。
+command-query-disabled: §c查询模式已禁用。
+command-usage-message: §f未知的指令。输入"/WorldRules help"查看帮助。
+command-no-permission: §c没有足够的权限。
+command-no-player: §c仅玩家可执行该指令。
+click-block-message: §f当前点击方块为： {0}。
+click-entity-message: §f当前点击实体为： {0}。
