@@ -1,17 +1,17 @@
-package org.quen.worldrules.listener;
+package org.quen.qnworldrules.listener;
 
-import org.quen.worldrules.config.Law;
+import org.quen.qnworldrules.config.Law;
 import org.bukkit.entity.Entity;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.EventPriority;
 import org.bukkit.event.Listener;
-import org.bukkit.event.entity.EntitySpawnEvent;
+import org.bukkit.event.entity.PigZapEvent;
 
-public class SpawnListener implements Listener {
+public class TransformListenerLegacy implements Listener {
     @EventHandler(priority = EventPriority.LOWEST, ignoreCancelled = true)
-    public void onEntitySpawn(EntitySpawnEvent e) {
+    public void onPigZap(PigZapEvent e) {
         Entity entity = e.getEntity();
-        if (Law.get(entity.getWorld()).preventEntitySpawn.test(entity.getType())) {
+        if (Law.get(entity.getWorld()).preventPigToZombiePigman) {
             e.setCancelled(true);
         }
     }

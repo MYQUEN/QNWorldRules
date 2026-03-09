@@ -1,9 +1,9 @@
-package org.quen.worldrules;
+package org.quen.qnworldrules;
 
-import org.quen.worldrules.command.WorldRulesCommand;
-import org.quen.worldrules.config.Lang;
-import org.quen.worldrules.config.Law;
-import org.quen.worldrules.listener.*;
+import org.quen.qnworldrules.command.WorldRulesCommand;
+import org.quen.qnworldrules.config.Lang;
+import org.quen.qnworldrules.config.Law;
+import org.quen.qnworldrules.listener.*;
 import org.bukkit.Bukkit;
 import org.bukkit.Material;
 import org.bukkit.plugin.PluginManager;
@@ -12,14 +12,14 @@ import org.bukkit.plugin.java.JavaPlugin;
 import java.io.*;
 import java.util.logging.Level;
 
-public class Main extends JavaPlugin {
-    private static Main plugin;
+public class QNWorldRules extends JavaPlugin {
+    private static QNWorldRules plugin;
 
-    public static Main getPlugin() {
+    public static QNWorldRules getPlugin() {
         return plugin;
     }
 
-    public Main() {
+    public QNWorldRules() {
         plugin = this;
     }
 

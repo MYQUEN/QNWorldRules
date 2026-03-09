@@ -1,6 +1,6 @@
-package org.quen.worldrules.config;
+package org.quen.qnworldrules.config;
 
-import org.quen.worldrules.Main;
+import org.quen.qnworldrules.QNWorldRules;
 import org.bukkit.Material;
 import org.bukkit.World;
 import org.bukkit.configuration.ConfigurationSection;
@@ -72,7 +72,7 @@ public class Law {
     }
 
     public static void load() {
-        Main plugin = Main.getPlugin();
+        QNWorldRules plugin = QNWorldRules.getPlugin();
         plugin.saveResource("global.yml", false);
         File dataFolder = plugin.getDataFolder();
         YamlConfiguration globalConfig = YamlConfiguration.loadConfiguration(new File(dataFolder, "global.yml"));
@@ -181,7 +181,7 @@ public class Law {
                 }
 
                 if (noMatching) {
-                    Main.getPlugin().getLogger().warning("Rule `" + rule + "` of `" + path + "` failed to match any entry in `" + enumType.getSimpleName() + "`.");
+                    QNWorldRules.getPlugin().getLogger().warning("Rule `" + rule + "` of `" + path + "` failed to match any entry in `" + enumType.getSimpleName() + "`.");
                 }
             }
             return enums.isEmpty() ? FALSE_PREDICATE : enums::contains;

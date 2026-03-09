@@ -1,4 +1,4 @@
-package org.quen.worldrules.util;
+package org.quen.qnworldrules.util;
 
 import java.util.HashSet;
 import java.util.Set;

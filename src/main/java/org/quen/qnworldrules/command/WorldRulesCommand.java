@@ -1,9 +1,9 @@
-package org.quen.worldrules.command;
+package org.quen.qnworldrules.command;
 
-import org.quen.worldrules.Main;
-import org.quen.worldrules.config.Lang;
-import org.quen.worldrules.config.Law;
-import org.quen.worldrules.listener.QueryListener;
+import org.quen.qnworldrules.QNWorldRules;
+import org.quen.qnworldrules.config.Lang;
+import org.quen.qnworldrules.config.Law;
+import org.quen.qnworldrules.listener.QueryListener;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.CommandSender;
@@ -13,7 +13,7 @@ import java.util.UUID;
 
 public class WorldRulesCommand implements CommandExecutor {
     public static void init() {
-        Main.getPlugin().getCommand("WorldRules").setExecutor(new WorldRulesCommand());
+        QNWorldRules.getPlugin().getCommand("WorldRules").setExecutor(new WorldRulesCommand());
     }
 
     @Override

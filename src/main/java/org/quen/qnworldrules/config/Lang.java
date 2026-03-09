@@ -1,6 +1,6 @@
-package org.quen.worldrules.config;
+package org.quen.qnworldrules.config;
 
-import org.quen.worldrules.Main;
+import org.quen.qnworldrules.QNWorldRules;
 import org.bukkit.configuration.Configuration;
 import org.bukkit.configuration.file.YamlConfiguration;
 
@@ -14,7 +14,7 @@ public class Lang {
     private static String prefix;
 
     public static void load() {
-        Main plugin = Main.getPlugin();
+        QNWorldRules plugin = QNWorldRules.getPlugin();
         plugin.saveResource("lang.yml", false);
         config = YamlConfiguration.loadConfiguration(new File(plugin.getDataFolder(), "lang.yml"));
         prefix = config.getString("prefix");

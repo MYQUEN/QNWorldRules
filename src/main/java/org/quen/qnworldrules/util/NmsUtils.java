@@ -1,4 +1,4 @@
-package org.quen.worldrules.util;
+package org.quen.qnworldrules.util;
 
 import org.bukkit.Bukkit;
 import org.bukkit.Server;

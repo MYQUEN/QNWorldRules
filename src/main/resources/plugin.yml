@@ -1,6 +1,6 @@
 name: QNWorldRules
 version: 1.0.0
-main: org.quen.worldrules.Main
+main: org.quen.qnworldrules.QNWorldRules
 load: POSTWORLD
 commands:
   WorldRules:

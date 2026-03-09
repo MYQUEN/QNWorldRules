@@ -1,8 +1,8 @@
-package org.quen.worldrules.listener;
+package org.quen.qnworldrules.listener;
 
-import org.quen.worldrules.config.Law;
-import org.quen.worldrules.util.DamageSourceUtils;
-import org.quen.worldrules.util.EnumUtils;
+import org.quen.qnworldrules.config.Law;
+import org.quen.qnworldrules.util.DamageSourceUtils;
+import org.quen.qnworldrules.util.EnumUtils;
 import org.bukkit.Material;
 import org.bukkit.World;
 import org.bukkit.block.Block;

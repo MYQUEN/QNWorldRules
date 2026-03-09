@@ -1,6 +1,6 @@
-package org.quen.worldrules.listener;
+package org.quen.qnworldrules.listener;
 
-import org.quen.worldrules.config.Law;
+import org.quen.qnworldrules.config.Law;
 import org.bukkit.Material;
 import org.bukkit.World;
 import org.bukkit.block.Block;

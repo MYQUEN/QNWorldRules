@@ -1,7 +1,7 @@
-package org.quen.worldrules.listener;
+package org.quen.qnworldrules.listener;
 
-import org.quen.worldrules.Main;
-import org.quen.worldrules.config.Lang;
+import org.quen.qnworldrules.QNWorldRules;
+import org.quen.qnworldrules.config.Lang;
 import org.bukkit.Bukkit;
 import org.bukkit.block.Block;
 import org.bukkit.entity.Entity;
@@ -25,7 +25,7 @@ public class QueryListener implements Listener {
     public static boolean add(UUID uuid) {
         if (instance == null) {
             instance = new QueryListener();
-            Bukkit.getPluginManager().registerEvents(instance, Main.getPlugin());
+            Bukkit.getPluginManager().registerEvents(instance, QNWorldRules.getPlugin());
         }
         return instance.players.add(uuid);
     }
